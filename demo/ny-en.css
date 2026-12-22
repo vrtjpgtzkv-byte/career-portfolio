@@ -1,0 +1,15 @@
+/* English localization spacing only; original Korean layout is unaffected. */
+html[lang=en] .cta[data-v-815d5d3c]{vertical-align:middle}
+html[lang=en] .fr[data-v-be77b319]{grid-template-columns:64px minmax(0,1fr) 34px 30px}
+html[lang=en] .fr[data-v-be77b319] .fn{white-space:nowrap;font-size:11px}
+html[lang=en] .wr[data-v-be77b319]{grid-template-columns:80px minmax(0,1fr) 34px}
+html[lang=en] .wr[data-v-be77b319] .wn{font-size:11px;white-space:nowrap}
+html[lang=en] .sch[data-v-be77b319]{grid-template-columns:60px repeat(7,minmax(0,1fr))}
+html[lang=en] .row[data-v-7aa161a0]{grid-template-columns:104px minmax(0,1fr) 34px}
+html[lang=en] .row[data-v-7aa161a0] .rn{font-size:12px}
+html[lang=en] .pl-seg{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+html[lang=en] .pl-seg .pl-b{font-size:11px;padding:7px 6px;min-width:0;white-space:nowrap;gap:5px}
+html[lang=en] .ch[data-v-be77b319] b{font-size:12px}
+html[lang=en] .kl[data-v-7aa161a0]{font-size:11px}
+html[lang=en] .kpi[data-v-7aa161a0] b em{font-size:10px}
+html[lang=en] #ny-demo-disclosure{font-size:10px}
